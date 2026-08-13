@@ -1,10 +1,10 @@
-/* Color Palette & Typography Variable Definitions */
+
 :root {
-    --color-primary: #4e3629;   /* Rich Coffee Dark Brown */
-    --color-secondary: #d4a373; /* Warm Roasted Almond Gold */
-    --color-accent: #e63946;    /* Vibrant Berry Red Call-to-Action */
-    --color-light: #fefae0;     /* Cream Accent Soft Background */
-    --color-dark: #281a14;      /* Deep Charcoal Brown Text */
+    --color-primary: #4e3629;   
+    --color-secondary: #d4a373; 
+    --color-accent: #e63946;    
+    --color-light: #fefae0;     
+    --color-dark: #281a14;      
 }
 
 /* Global Document Reset System */
@@ -26,7 +26,7 @@ img {
     height: auto;
     display: block;
 }
-/* --- MOBILE LAYOUTS (Default State) --- */
+
 
 .site-header {
     display: flex;
@@ -39,7 +39,7 @@ img {
 
 .logo { font-weight: bold; font-size: 1.2rem; }
 
-/* Requirement: Hide navigation links behind styled static hamburger icon on mobile */
+
 .hamburger-menu { font-size: 1.5rem; cursor: pointer; }
 .main-nav { display: none; }
 
@@ -101,7 +101,7 @@ img {
 }
 
 .footer-links a { color: var(--color-secondary); text-decoration: none; margin: 0 10px; }
-/* --- TABLET MEDIA BREAKPOINT (~768px) --- */
+
 @media (min-width: 768px) {
     .hero-content {
         padding: 60px 40px;
@@ -109,7 +109,7 @@ img {
     
     .hero-content h1 { font-size: 2.8rem; }
     
-    /* Features layer splits smoothly into a two-column balancing matrix */
+    
     .features-section {
         grid-template-columns: repeat(2, 1fr);
         padding: 60px 40px;
@@ -118,19 +118,19 @@ img {
     .testimonial-section { padding: 60px 40px; }
     .quote-box { padding: 40px; }
 }
-/* --- DESKTOP MEDIA BREAKPOINT (~1024px) --- */
+
 @media (min-width: 1024px) {
     .site-header {
         padding: 20px 80px;
     }
     
-    /* Requirement Met: Hide hamburger bar and reveal inline navigation menu links layout */
+   
     .hamburger-menu { display: none; }
     .main-nav { display: flex; gap: 30px; }
     .main-nav a { color: #fff; text-decoration: none; font-weight: bold; }
     .main-nav a:hover { color: var(--color-secondary); }
 
-    /* Hero maps side-by-side elements symmetrically */
+    
     .hero-section {
         grid-template-columns: 1fr 1fr;
         align-items: center;
@@ -139,7 +139,7 @@ img {
     .hero-content { text-align: left; padding: 80px; }
     .hero-media img { height: 100%; min-height: 450px; }
 
-    /* Requirement Met: Expand features array into 3 uniform side-by-side components */
+    
     .features-section {
         grid-template-columns: repeat(3, 1fr);
         max-width: 1200px;
@@ -153,7 +153,7 @@ img {
         padding: 80px 20px;
     }
 
-    /* Footer layouts unstack smoothly across desktop horizons */
+    
     .site-footer {
         grid-template-columns: 1fr auto;
         padding: 30px 80px;
@@ -161,29 +161,29 @@ img {
     }
 }
 @media (min-width: 1024px) {
-    /* ... your other desktop styles ... */
+    
 
-    /* Update this specific rule to shrink the image layout size */
+   /
     .hero-media img {
         width: 100%;
-        max-width: 550px;    /* Prevents the image container from becoming too wide */
-        height: 250px;       /* Shrinks the vertical height down from 450px */
-        object-fit: cover;   /* Keeps the coffee cup looking sharp and perfectly cropped */
-        margin: 0 auto;      /* Centers the smaller image within its column block area */
-        border-radius: 20px;  /* Optional: Softens the layout corners nicely */
+        max-width: 550px;    
+        height: 250px;       
+        object-fit: cover;  
+        margin: 0 auto;     
+        border-radius: 20px;  
     }
 }
 @media (min-width: 1024px) {
-    /* ... your other desktop styles ... */
+    
 
-    /* Update this specific rule to shrink the image layout size */
+    
     .logo img {
         width: 100%;
-        max-width: 500px;    /* Prevents the image container from becoming too wide */
-        height: 380px;       /* Shrinks the vertical height down from 450px */
-        object-fit: cover;   /* Keeps the coffee cup looking sharp and perfectly cropped */
-        margin: 0 auto;      /* Centers the smaller image within its column block area */
-        border-radius: 8px;  /* Optional: Softens the layout corners nicely */
+        max-width: 500px;    
+        height: 380px;       
+        object-fit: cover;   
+        margin: 0 auto;      
+        border-radius: 8px;  
     }
 }
 
