@@ -1,0 +1,176 @@
+/* Color Palette & Typography Variable Definitions */
+:root {
+    --color-primary: #4e3629;   /* Rich Coffee Dark Brown */
+    --color-secondary: #d4a373; /* Warm Roasted Almond Gold */
+    --color-accent: #e63946;    /* Vibrant Berry Red Call-to-Action */
+    --color-light: #fefae0;     /* Cream Accent Soft Background */
+    --color-dark: #281a14;      /* Deep Charcoal Brown Text */
+}
+
+/* Global Document Reset System */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'PT Sans', sans-serif;
+    color: var(--color-dark);
+    background-color: #ffffff;
+    line-height: 1.6;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+/* --- MOBILE LAYOUTS (Default State) --- */
+
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    background-color: var(--color-primary);
+    color: #fff;
+}
+
+.logo { font-weight: bold; font-size: 1.2rem; }
+
+/* Requirement: Hide navigation links behind styled static hamburger icon on mobile */
+.hamburger-menu { font-size: 1.5rem; cursor: pointer; }
+.main-nav { display: none; }
+
+.hero-section {
+    display: grid;
+    grid-template-columns: 1fr;
+    background-color: var(--color-light);
+}
+
+.hero-content {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.hero-content h1 { font-size: 2.2rem; margin-bottom: 16px; color: var(--color-primary); }
+.hero-content p { margin-bottom: 24px; font-size: 1.1rem; }
+
+.cta-btn {
+    background-color: var(--color-accent);
+    color: #fff;
+    border: none;
+    padding: 14px 28px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.hero-media img { height: 260px; object-fit: cover; }
+
+.features-section, .testimonial-section {
+    padding: 60px 20px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+}
+
+.feature-card { text-align: center; padding: 10px; }
+.feature-icon { font-size: 3rem; margin-bottom: 10px; }
+.feature-card h3 { margin-bottom: 12px; color: var(--color-primary); }
+
+.quote-box {
+    background-color: #f9f9f9;
+    border-left: 5px solid var(--color-secondary);
+    padding: 30px 20px;
+    border-radius: 4px;
+}
+
+.quote-text { font-style: italic; font-size: 1.2rem; margin-bottom: 12px; }
+.quote-author { color: var(--color-primary); font-weight: bold; }
+
+.site-footer {
+    background-color: var(--color-dark);
+    color: #fff;
+    padding: 30px 20px;
+    text-align: center;
+    display: grid;
+    gap: 15px;
+}
+
+.footer-links a { color: var(--color-secondary); text-decoration: none; margin: 0 10px; }
+/* --- TABLET MEDIA BREAKPOINT (~768px) --- */
+@media (min-width: 768px) {
+    .hero-content {
+        padding: 60px 40px;
+    }
+    
+    .hero-content h1 { font-size: 2.8rem; }
+    
+    /* Features layer splits smoothly into a two-column balancing matrix */
+    .features-section {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 60px 40px;
+    }
+    
+    .testimonial-section { padding: 60px 40px; }
+    .quote-box { padding: 40px; }
+}
+/* --- DESKTOP MEDIA BREAKPOINT (~1024px) --- */
+@media (min-width: 1024px) {
+    .site-header {
+        padding: 20px 80px;
+    }
+    
+    /* Requirement Met: Hide hamburger bar and reveal inline navigation menu links layout */
+    .hamburger-menu { display: none; }
+    .main-nav { display: flex; gap: 30px; }
+    .main-nav a { color: #fff; text-decoration: none; font-weight: bold; }
+    .main-nav a:hover { color: var(--color-secondary); }
+
+    /* Hero maps side-by-side elements symmetrically */
+    .hero-section {
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+    }
+    
+    .hero-content { text-align: left; padding: 80px; }
+    .hero-media img { height: 100%; min-height: 450px; }
+
+    /* Requirement Met: Expand features array into 3 uniform side-by-side components */
+    .features-section {
+        grid-template-columns: repeat(3, 1fr);
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 80px 20px;
+    }
+
+    .testimonial-section {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 80px 20px;
+    }
+
+    /* Footer layouts unstack smoothly across desktop horizons */
+    .site-footer {
+        grid-template-columns: 1fr auto;
+        padding: 30px 80px;
+        text-align: left;
+    }
+}
+@media (min-width: 1024px) {
+    /* ... your other desktop styles ... */
+
+    /* Update this specific rule to shrink the image layout size */
+    .hero-media img {
+        width: 100%;
+        max-width: 550px;    /* Prevents the image container from becoming too wide */
+        height: 250px;       /* Shrinks the vertical height down from 450px */
+        object-fit: cover;   /* Keeps the coffee cup looking sharp and perfectly cropped */
+        margin: 0 auto;      /* Centers the smaller image within its column block area */
+        border-radius: 20px;  /* Optional: Softens the layout corners nicely */
+    }
+}
+
