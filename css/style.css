@@ -173,4 +173,17 @@ img {
         border-radius: 20px;  /* Optional: Softens the layout corners nicely */
     }
 }
+@media (min-width: 1024px) {
+    /* ... your other desktop styles ... */
+
+    /* Update this specific rule to shrink the image layout size */
+    .logo img {
+        width: 100%;
+        max-width: 500px;    /* Prevents the image container from becoming too wide */
+        height: 380px;       /* Shrinks the vertical height down from 450px */
+        object-fit: cover;   /* Keeps the coffee cup looking sharp and perfectly cropped */
+        margin: 0 auto;      /* Centers the smaller image within its column block area */
+        border-radius: 8px;  /* Optional: Softens the layout corners nicely */
+    }
+}
 
