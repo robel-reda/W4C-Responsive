@@ -186,4 +186,9 @@ img {
         border-radius: 8px;  
     }
 }
+:root {
+   
+    --color-primary: red; 
+}
+
 
