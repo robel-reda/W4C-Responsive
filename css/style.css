@@ -185,5 +185,46 @@ img {
         margin: 0 auto;      
         border-radius: 8px;  
     }
+}.newsletter-section {
+    background-color: pink;
+    padding: 60px 20px;
+    text-align: center;
 }
+.newsletter-container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+.newsletter-form {
+    display: flex;
+    flex-direction: column; /* Mobile first stack */
+    gap: 15px;
+    margin-top: 25px;
+}
+.newsletter-form input {
+    padding: 14px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    width: 100%;
+}
+.newsletter-form button {
+    padding: 14px 28px;
+    background-color: var(--color-primary, #4a2c11);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Tablet & Desktop Layouts */
+@media (min-width: 768px) {
+    .newsletter-form {
+        flex-direction: row; /* Inline side-by-side layout */
+    }
+    .newsletter-form input {
+        flex: 1;
+    }
+}
+
 
