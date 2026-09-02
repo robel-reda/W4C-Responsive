@@ -175,8 +175,6 @@ img {
 }
 @media (min-width: 1024px) {
     
-
-    
     .logo img {
         width: 100%;
         max-width: 500px;    
@@ -186,4 +184,3 @@ img {
         border-radius: 8px;  
     }
 }
-
