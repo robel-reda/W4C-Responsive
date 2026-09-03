@@ -13,7 +13,7 @@ All completed changes were merged into `master`.
 
 ## Technologies
 
-- HTML5
-- CSS3
+- HTML
+- CSS
 - Git
 - GitHub
