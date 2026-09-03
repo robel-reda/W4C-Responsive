@@ -11,8 +11,7 @@ This project was developed using separate feature and fix branches:
 All completed changes were merged into `master`.
 
 ## Merge Conflict Resolution
-
-A merge conflict occurred while merging the feature branches into `master`.
+so the  merge conflict happens while merging the feature branches into `master`.
 The conflict was resolved manually search and vs automatice pick the bug and the final changes were committed to the repository.
 
 - `fix/newsletter-signup`
